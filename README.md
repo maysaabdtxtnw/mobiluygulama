@@ -1,0 +1,2 @@
+# mobiluygulama
+sınav
